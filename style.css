@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    background: #444;
+}
+
+nav button {
+    flex: 1;
+    padding: 1em;
+    background: #444;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+nav button.active {
+    background: #666;
+}
+
+section {
+    margin: 40px auto 0;
+    display: none;
+    padding: 1em;
+    background: #fff;
+    max-width: 400px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+section.active {
+    display: block;
+}
+
+.input {
+    display: block;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+input, select, button {
+    padding: 0.5em;
+    margin: 0.5em 0;
+    width: 100%;
+}
+
+.result {
+    background: #ffffff;
+    padding: 0.8em;
+    margin-top: 1em;
+    border-radius: 5px;
+    border: 2px solid black;
+}
+
+.calbtn {
+    background-color: #002a4d;
+    color: white;
+}
+
+.calbtn:hover {
+    background-color: #000000;
+    cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    nav button {
+        flex: 100%;
+    }
+    header {
+        font-size: 1.2em;
+    }
+    section {
+        max-width: 95%;
+        margin: 20px auto;
+        padding: 0.8em;
+    }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SOAP Utilities Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>SOAP Dashboard</header>
+
+<nav>
+    <button class="tab-btn active" data-tab="calc">Calculator</button>
+    <button class="tab-btn" data-tab="country">Country Info</button>
+    <button class="tab-btn" data-tab="temp">Temperature Converter</button>
+    <button class="tab-btn" data-tab="number">Number Converter</button>
+</nav>
+
+<section id="calc" class="active">
+    <h2>Calculator API</h2>
+    <input type="number" id="num1" class="input" placeholder="Enter first number">
+    <input type="number" id="num2" class="input" placeholder="Enter second number">
+    <select id="operation">
+        <option value="Add">Add</option>
+        <option value="Subtract">Subtract</option>
+        <option value="Multiply">Multiply</option>
+        <option value="Divide">Divide</option>
+    </select>
+    <button class="calbtn" onclick="useCalculator()">Calculate</button>
+    <div class="result" id="calcResult"></div>
+</section>
+
+<section id="country">
+    <h2>Country Info Service</h2>
+    <input type="text" id="countryName" class="input" placeholder="Enter country name (e.g., Pakistan)">
+    <button class="calbtn" onclick="getCountryInfo()">Get Info</button>
+    <div class="result" id="countryResult"></div>
+</section>
+
+<section id="temp">
+    <h2>Temperature Conversion Service</h2>
+    <input type="number" id="tempValue" class="input" placeholder="Enter temperature">
+    <select id="tempType">
+        <option value="CtoF">Celsius to Fahrenheit</option>
+        <option value="FtoC">Fahrenheit to Celsius</option>
+    </select>
+    <button class="calbtn" onclick="convertTemp()">Convert</button>
+    <div class="result" id="tempResult"></div>
+</section>
+
+<section id="number">
+    <h2>Number Conversion Service</h2>
+    <input type="number" id="numberValue" class="input" placeholder="Enter number">
+    <select id="numType">
+        <option value="NumberToWords">Number to Words</option>
+        <option value="NumberToDollars">Number to Currency Words</option>
+    </select>
+    <button class="calbtn" onclick="convertNumber()">Convert</button>
+    <div class="result" id="numberResult"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
